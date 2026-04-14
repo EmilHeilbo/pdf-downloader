@@ -22,7 +22,7 @@ dependencies = [
 dev = [
   "coverage~=7.13.4",
   "diffpdf~=1.2.0",
-  "pytest~=9.0.2",
+  "pytest~=9.0.3",
 ]
 
 [build-system]
